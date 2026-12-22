@@ -41,10 +41,10 @@
     "@snyk/protect": "latest"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "~0.803.20",
+    "@angular-devkit/build-angular": "~22.3.2",
     "@angular/cli": "~8.3.23",
     "@angular/compiler": "~8.2.14",
-    "@angular/compiler-cli": "~8.2.14",
+    "@angular/compiler-cli": "~22.3.4",
     "@angular/language-service": "~8.2.14",
     "@babel/compat-data": "~7.8.0",
     "@ionic/angular-toolkit": "^2.1.1",
@@ -62,7 +62,7 @@
     "jasmine-core": "~3.4.0",
     "jasmine-spec-reporter": "~4.2.1",
     "javascript-obfuscator": "^0.27.2",
-    "karma": "~4.1.0",
+    "karma": "~4.4.1",
     "karma-chrome-launcher": "~2.2.0",
     "karma-coverage-istanbul-reporter": "~2.0.1",
     "karma-jasmine": "~2.0.1",
